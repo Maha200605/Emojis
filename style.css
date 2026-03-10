@@ -1,0 +1,91 @@
+
+body{
+    background-color: lightcoral;
+}
+.emoji-face{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    position: relative;
+}
+.eye1{
+    width: 14px;
+    height: 15px;
+    border-radius: 60%;
+    position: absolute;
+    background-color: black;
+    top: 30px;
+    left: 20px;
+}
+.eye2{
+    width: 14px;
+    height: 15px;
+    border-radius: 50%;
+    position: absolute;
+    background-color: black;
+    top: 30px;
+    right: 20px;
+}
+.mouth{
+    position: absolute;
+    height: 32px;
+    width: 70px;
+    background-color: black;
+    border-radius: 0 0 60px 60px;
+    top: 55px;
+    left: 15px;
+    z-index: 1;
+    overflow: hidden;
+}
+.tongue{
+    height: 35px;
+    background-color:royalblue;
+    width: 33px;
+    position: absolute;
+    border-radius: 40%;
+    top: 15px;
+    left: 17px;
+    z-index: 2;
+    overflow: hidden;
+}
+.mouth1{
+    position: absolute;
+    height: 29px;
+    width: 30px;
+    background-color: black;
+    border-radius: 40% 40% 40% 40%;
+    top: 54px;
+    left: 34px;
+    z-index: 1;
+    overflow: hidden;
+}
+.eye3{
+    width: 8px;
+    height: 15px;
+    border-radius: 60%;
+    position: absolute;
+    background-color: black;
+    top: 30px;
+    left: 20px;
+}
+.eye4{
+    width: 8px;
+    height: 15px;
+    border-radius: 60%;
+    position: absolute;
+    background-color: black;
+    top: 30px;
+    right: 20px;
+}
+.mouth2{
+    position: absolute;
+    height: 10px;
+    width: 60px;
+    background-color: black;
+    border-radius: 40% 40% 40% 40%;
+    top: 63px;
+    left: 20px;
+    z-index: 1;
+    overflow: hidden;
+}
